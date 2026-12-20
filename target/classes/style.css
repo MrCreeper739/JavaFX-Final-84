@@ -1,0 +1,52 @@
+.root {
+
+    -fx-background-color: lightgray;
+    -fx-padding: 20;
+    -fx-spacing: 8;
+    -fx-font-family: verdana;
+}
+
+.flow-pane {
+
+    -fx-hgap: 12;
+    -fx-vgap: 8;
+}
+
+.hbox {
+
+    -fx-spacing: 8;
+}
+
+.container {
+
+    -fx-spacing: 8;
+    -fx-padding: 10;
+    -fx-border-color: darkgray;
+    -fx-border-width: 1;
+}
+
+.button {
+    -fx-background-color: #add8e6;
+    -fx-background-radius: 5;
+    -fx-text-fill: darkblue;
+}
+.button:hover {
+
+    -fx-cursor: hand;
+    -fx-background-color: #85a5af;
+}
+
+.remove {
+
+    -fx-background-color: tomato;
+    -fx-text-fill: darkred;
+}
+.remove:hover {
+
+    -fx-background-color: rgb(218, 85, 62);
+}
+
+#total {
+
+    -fx-font-weight: bold;
+}
